@@ -3,11 +3,11 @@
 <p align = "center"><img src = "https://github-widgetbox.vercel.app/api/profile?username=wattsoner&data=followers,repositories,stars,commits"></p>
 
 ```diff 
-💀 Age: 21
-📬 Contacts: discord @ 8068
+💀 Age: 22
+📬 Contacts: wattie@chompgames.co.uk
 🖥️ Favorite Coding Lang: Java, C# & C++
 👾 Learning: C#, C++
-💼 Experience: 4 years (Java), 3 years (c#) 6 months (c++).
+💼 Experience: 4 years (Java), 4 years (c#) 6 months (c++).
 🌳 Hobbies: Playing games, TV & coding.
 🛠️ Working On: Workflow Toolkit (Unity Plugin)
 
