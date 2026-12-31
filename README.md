@@ -26,8 +26,10 @@ I build tools for game developers, and games more people can play. I studied Gam
 
 ### GitHub stats
 
+<p>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wattsoner&theme=github_dark" alt="Stars, commits, pull requests and issues" width="412">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wattsoner&theme=github_dark" alt="Languages used in my public repos" width="412">
+</p>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=wattsoner&custom_title=Last%2031%20days&bg_color=0d1117&color=f5f6f8&line=ff8b33&point=ffcb2e&area=true&area_color=ff8b33&hide_border=true&radius=0&height=300" alt="My GitHub contributions over the last 31 days" width="100%">
 
